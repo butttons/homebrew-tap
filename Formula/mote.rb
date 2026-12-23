@@ -7,22 +7,22 @@ class Mote < Formula
   on_macos do
     on_arm do
       url "https://github.com/butttons/mote/releases/download/v0.1.0/mote-darwin-arm64.tar.gz"
-      sha256 "cea257766972c50da4d0affc012168b6d549b2bb11616e941f978a91fe5a32a1"
+      sha256 "7d2b6123292fe112e109cb6bb261213be7854422f3014d8e7b364ffaed84e047"
     end
     on_intel do
       url "https://github.com/butttons/mote/releases/download/v0.1.0/mote-darwin-amd64.tar.gz"
-      sha256 "15f624fe3a1416683c5ac3e5308d93cfc52517fd71f9e51d2b772f6e93e77058"
+      sha256 "afc24be23e5e19d19cb21d9df153ce9c4b2790c7d452e4fe0156a928532a3edb"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/butttons/mote/releases/download/v0.1.0/mote-linux-arm64.tar.gz"
-      sha256 "f56eec901c95e82d7ac0222ace18b02e2f5184b297c22fe9a56d701c7b1d8c14"
+      sha256 "0b03659de3ef407802ad999549f3df61f4f15dcf214af101f4caaf96ffd3aa05"
     end
     on_intel do
       url "https://github.com/butttons/mote/releases/download/v0.1.0/mote-linux-amd64.tar.gz"
-      sha256 "8911872b49792356cc95924278a0297a30529f1875310dbea300e8a264ebc2d0"
+      sha256 "224d0ce329aba56c2953ec7f15251986c8512cb16cc4ecceae63aebb6fff1335"
     end
   end
 
