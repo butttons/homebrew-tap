@@ -1,28 +1,28 @@
 class Mote < Formula
   desc "Self-hosted iOS Simulator and Android Emulator fleet for humans and agents"
   homepage "https://github.com/butttons/mote"
-  version "0.1.1"
+  version "0.1.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/butttons/mote/releases/download/v0.1.1/mote-darwin-arm64.tar.gz"
-      sha256 "ecb377dfbb2e291b8471fb428143e7c8f00d0b36cf830679834a9bc8d68331ae"
+      url "https://github.com/butttons/mote/releases/download/v0.1.2/mote-darwin-arm64.tar.gz"
+      sha256 "bde5a88595d02cf9b5c04acc29f5c11431ae9529d280634d7bec941061879b68"
     end
     on_intel do
-      url "https://github.com/butttons/mote/releases/download/v0.1.1/mote-darwin-amd64.tar.gz"
-      sha256 "ff2dcaa3b7d8ade734b570939f20f616adc56756b35f9de7944900d77b4f887b"
+      url "https://github.com/butttons/mote/releases/download/v0.1.2/mote-darwin-amd64.tar.gz"
+      sha256 "66e8b52df8e949ec0f231a9e30ecc203791a8cf1115e15e882d9fec887cd6a17"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/butttons/mote/releases/download/v0.1.1/mote-linux-arm64.tar.gz"
-      sha256 "68f3b9d295462de45c9cf13e636fa7e6c6c646412e3de34a4b3d37f703c739cd"
+      url "https://github.com/butttons/mote/releases/download/v0.1.2/mote-linux-arm64.tar.gz"
+      sha256 "f12f85a0ccdb03bb76ae2d34d8c009a0a642856f4a6480641bbe1b6e6263eef1"
     end
     on_intel do
-      url "https://github.com/butttons/mote/releases/download/v0.1.1/mote-linux-amd64.tar.gz"
-      sha256 "bb1ecd8241da906e115e7a25706b8e7064804bcb1f3dd1e47c2414597e987767"
+      url "https://github.com/butttons/mote/releases/download/v0.1.2/mote-linux-amd64.tar.gz"
+      sha256 "3254ad3159f367078aef0689c97ba438b378460b81589f38d2fa8585f1ee7ccf"
     end
   end
 
